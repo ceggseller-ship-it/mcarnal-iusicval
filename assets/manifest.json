@@ -10,7 +10,7 @@
         }
     ],
     "id": "/id.html",
-    "start_url": "/",
+    "start_url": "/id.html",
     "background_color": "#f5f6fb",
     "display": "standalone",
     "scope": "/",
