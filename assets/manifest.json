@@ -9,7 +9,7 @@
             "purpose": "any maskable"
         }
     ],
-    "id": "/",
+    "id": "/id.html",
     "start_url": "/",
     "background_color": "#f5f6fb",
     "display": "standalone",
